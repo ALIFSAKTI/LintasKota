@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primaryColor">#0066FF</color>
+    <color name="colorPrimary">#0066FF</color>
+    <color name="accentColor">#FF8800</color>
+    <color name="colorAccent">#FF8800</color> <color name="backgroundColor">#F5F5F5</color>
+    <color name="surfaceColor">#FFFFFF</color>
+
+    <color name="gray_text">#757575</color>
+    <color name="gray_light">#EEEEEE</color>
+    <color name="divider_color">#E0E0E0</color>
+
+    <color name="redbus_red">#D84F57</color>
+</resources>

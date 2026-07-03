@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LintasKota</string>
+    <string name="developer_info">Developer: Muhammad Alif Sakti (H071241018)</string>
+    <string name="change_language">Bahasa</string>
+    <string name="dari">Dari</string>
+    <string name="ke">Ke</string>
+    <string name="tanggal_perjalanan">Tanggal Perjalanan</string>
+    <string name="besok">Besok</string>
+    <string name="cari_perjalanan">Cari Perjalanan</string>
+
+    <string name="penawaran_terbaik">Penawaran Terbaik untuk Anda</string>
+    <string name="lihat_semua">Lihat Semua</string>
+    <string name="hemat_50k">Hemat Hingga Rp 50k</string>
+    <string name="kode_promo">Gunakan kode: LINTASKOTA</string>
+    <string name="cashback_10">Cashback 10%</string>
+    <string name="rute_promo">Khusus Makassar - Palopo</string>
+
+    <string name="keuntungan_title">Keuntungan LintasKota</string>
+    <string name="pilihan_terbanyak">Sopir Terverifikasi</string>
+    <string name="pilihan_terbanyak_desc">Lihat rating &amp; ulasan</string>
+    <string name="dukungan_247">Armada Bersih</string>
+    <string name="dukungan_247_desc">Kendaraan selalu terawat</string>
+
+    <!-- Missing strings identified from HomeScreen.kt -->
+    <string name="hiace_promo_desc">Promo Toyota Hiace</string>
+    <string name="promo_text">Dapatkan Diskon Spesial untuk Perjalanan Anda</string>
+    <string name="booking_now">Pesan Sekarang</string>
+    <string name="search_trip_title">Cari Tiket Perjalanan</string>
+    <string name="kota_asal">Kota Asal</string>
+    <string name="kota_tujuan">Kota Tujuan</string>
+    <string name="diskon_label">DISKON</string>
+    <string name="per_orang">/ orang</string>
+    <string name="sopir_terverifikasi">Sopir Terverifikasi</string>
+    <string name="armada_bersih">Armada Bersih</string>
+    <string name="lokasi_realtime">Lokasi Real-time</string>
+    <string name="ulasan_count">10k+ Ulasan Pelanggan</string>
+    <string name="mitra_count">500+ Mitra Pengemudi</string>
+    <string name="rute_count">100+ Rute Perjalanan</string>
+    <string name="rute_populer">Rute Populer</string>
+    <string name="home">Beranda</string>
+    <string name="pesan">Pesan</string>
+    <string name="riwayat">Riwayat</string>
+    <string name="pilih_tanggal">Pilih Tanggal</string>
+    <string name="kembali">Kembali</string>
+    <string name="riwayat_perjalanan">Riwayat Perjalanan</string>
+    <string name="empty_riwayat">Belum ada riwayat perjalanan</string>
+
+    <!-- Login Strings -->
+    <string name="welcome_back">Selamat Datang</string>
+    <string name="login_subtitle">Masuk untuk melanjutkan perjalanan</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Masuk</string>
+    <string name="logging_in">Sedang Masuk...</string>
+    <string name="error_empty_fields">Email dan password harus diisi</string>
+    <string name="login_success">Login Berhasil</string>
+    <string name="login_failed">Email atau Password salah!</string>
+    <string name="no_account">Belum punya akun? </string>
+    <string name="sign_up">Daftar</string>
+    <string name="create_account">Buat Akun Baru</string>
+    <string name="signup_subtitle">Lengkapi data untuk mulai memesan travel</string>
+    <string name="name_hint">Nama Lengkap</string>
+    <string name="signup_button">Daftar Sekarang</string>
+    <string name="signup_success">Akun berhasil dibuat! Silakan masuk.</string>
+    <string name="already_have_account">Sudah punya akun? </string>
+    <string name="logo_desc">Logo LintasKota</string>
+    <string name="rute_format">%1$s → %2$s</string>
+    <string name="driver_detail_format">%1$s (%2$s → %3$s)</string>
+</resources>

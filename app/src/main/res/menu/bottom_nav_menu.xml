@@ -1,0 +1,14 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/homes"
+        android:title="@string/home" />
+    <item
+        android:id="@+id/nav_pesan"
+        android:icon="@drawable/ic_pesan"
+        android:title="@string/pesan" />
+    <item
+        android:id="@+id/nav_riwayat"
+        android:icon="@drawable/ic_symbols_history"
+        android:title="@string/riwayat" />
+</menu>
